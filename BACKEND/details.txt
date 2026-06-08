@@ -1,0 +1,4 @@
+User Name : gursimransinghdehal_db_user
+Mongo pass : 0YNcNFzGU6aEbWQg
+
+mongodb+srv://gursimransinghdehal_db_user:0YNcNFzGU6aEbWQg@cluster0.ldhyfif.mongodb.net/
